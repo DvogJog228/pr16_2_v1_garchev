@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "pr16_2_v1_grachev/1.0.0": {
+        "runtime": {
+          "pr16_2_v1_grachev.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "pr16_2_v1_grachev/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

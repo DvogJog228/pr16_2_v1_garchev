@@ -1,0 +1,33 @@
+﻿<Window x:Class="pr16_2_v1_grachev.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:pr16_2_v1_grachev"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10" HorizontalAlignment="Center">
+            <Button x:Name="btnExport" Content=" Экспорт в CSV" Click="BtnExport_Click"
+                Width="150" Margin="5" Padding="8"/>
+            <Button x:Name="btnImport" Content=" Импорт из CSV" Click="BtnImport_Click"
+                    Width="150" Margin="5" Padding="8"/>
+        </StackPanel>
+
+        <DataGrid x:Name="dgStudents" Grid.Row="1"
+            AutoGenerateColumns="False" IsReadOnly="True"
+            AlternatingRowBackground="#F0F0F0" GridLinesVisibility="Horizontal">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Фамилия" Binding="{Binding LastName}" Width="2*"/>
+                <DataGridTextColumn Header="Имя" Binding="{Binding FirstName}" Width="2*"/>
+                <DataGridTextColumn Header="Группа" Binding="{Binding Group}" Width="*"/>
+                <DataGridTextColumn Header="Средний балл" Binding="{Binding AverageScore}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>
